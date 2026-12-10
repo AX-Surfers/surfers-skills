@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<title>수강확인증 - {{TITLE}}</title>
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #eef0f3; color: #1a1a1a;
+    font-family: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; }
+  .sheet { width: 210mm; height: 297mm; margin: 0 auto 24px; background: #fff;
+    padding: 28mm 24mm; display: flex; }
+  table { width: 100%; border-collapse: collapse; border: 1.5px solid #1a1a1a; table-layout: fixed; }
+  td { border: 1px solid #1a1a1a; padding: 0 18px; font-size: 20px; }
+  .head { height: 34mm; text-align: center; font-size: 40px; font-weight: 700; letter-spacing: 6px; }
+  .label { width: 30mm; }
+  .row { height: 22mm; }
+  .val { font-weight: 600; }
+  .foot { text-align: center; vertical-align: top; padding-top: 18mm; }
+  .foot p { margin: 0 0 20mm; font-size: 19px; }
+  .issuer { display: flex; justify-content: flex-end; align-items: center; gap: 14px;
+    padding-right: 10mm; font-size: 20px; position: relative; }
+  .stamp { position: relative; width: 22mm; height: 22mm; display: inline-flex;
+    align-items: center; justify-content: center; }
+  .stamp svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+  @media print { body { background: #fff; } .sheet { margin: 0; break-after: page; } }
+</style></head><body>
+{{SHEETS}}
+</body></html>
